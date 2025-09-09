@@ -1,15 +1,4 @@
-Here’s a professional **README.md** for your Stopwatch project 👇
 
----
-
-# ⏱️ Stopwatch – Vanilla JavaScript
-
-A simple **stopwatch application** built with **HTML, CSS, and Vanilla JavaScript**.
-It allows you to **start, stop, and reset** the timer with hours, minutes, and seconds tracking.
-
-👉 [Live Demo](https://stop-watch-timer-rosy.vercel.app/)
-
----
 
 ## 📸 Screenshot
 

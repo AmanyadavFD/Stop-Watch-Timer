@@ -1,0 +1,77 @@
+/* Base styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container layout */
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+.heading-1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+/* Time display */
+.para {
+  font-size: 4rem;
+  margin-bottom: 30px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+/* Buttons container */
+.btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Button styles */
+.button {
+  font-size: 1.5rem;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  color: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.button:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .heading-1 {
+    font-size: 2rem;
+  }
+  .para {
+    font-size: 3rem;
+  }
+  .button {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+  }
+}

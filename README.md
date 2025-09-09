@@ -28,9 +28,10 @@ It allows you to **start, stop, and reset** the timer with hours, minutes, and s
 
 ## 📸 Screenshot
 
-*(Add your pro<img width="1366" height="768" alt="Screenshot from 2025-09-09 13-51-51" src="https://github.com/user-attachments/assets/f7915b26-e2c8-4d21-a826-9e84cc2147d3" />
+
 ject screenshot here if available)*
 *(Add your project screenshot here if available)*
+<img width="1366" height="768" alt="Screenshot from 2025-09-09 13-51-51" src="https://github.com/user-attachments/assets/c2ddf932-0084-4c3b-a62b-0589ef92fa02" />
 
 ---
 
